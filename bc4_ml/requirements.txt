@@ -1,0 +1,18 @@
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.17.1
+statsmodels==0.14.6
+pingouin==0.6.1
+scikit-learn==1.9.0
+flaml==2.6.0
+optuna==4.9.0
+plotly==6.8.0
+matplotlib==3.7.5
+seaborn==0.13.2
+joblib==1.5.3
+xgboost==3.2.0
+lightgbm==4.6.0
+catboost==1.2.10
+# PyTorch with CUDA 12.8 for RTX 5070 (Blackwell, CC 12.0)
+# Install separately: pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cu128
+# torch==2.12.0.dev20260408+cu128

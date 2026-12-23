@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==7.4.4
+pytest-cov==4.1.0
+ruff==0.1.0
+# Optional: AutoGluon for AutoML comparison (not core pipeline)
+# autogluon.tabular==1.2.0
